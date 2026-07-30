@@ -1,0 +1,14 @@
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\bin\Debug\net10.0\Aula_Interface.exe
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\bin\Debug\net10.0\Aula_Interface.deps.json
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\bin\Debug\net10.0\Aula_Interface.runtimeconfig.json
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\bin\Debug\net10.0\Aula_Interface.dll
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\bin\Debug\net10.0\Aula_Interface.pdb
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\obj\Debug\net10.0\Aula_Interface.GeneratedMSBuildEditorConfig.editorconfig
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\obj\Debug\net10.0\Aula_Interface.AssemblyInfoInputs.cache
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\obj\Debug\net10.0\Aula_Interface.AssemblyInfo.cs
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\obj\Debug\net10.0\Aula_Interface.csproj.CoreCompileInputs.cache
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\obj\Debug\net10.0\Aula_Interface.dll
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\obj\Debug\net10.0\refint\Aula_Interface.dll
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\obj\Debug\net10.0\Aula_Interface.pdb
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\obj\Debug\net10.0\Aula_Interface.genruntimeconfig.cache
+S:\RIDER IDE\Projetos estudos\Aula_Interface\Aula_Interface\obj\Debug\net10.0\ref\Aula_Interface.dll
